@@ -1,0 +1,5 @@
+chromadb>=1.5.9,<2
+filelock
+wn
+sentence-transformers
+tqdm
